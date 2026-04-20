@@ -1,0 +1,13 @@
+{
+  "slug": "family-cultivation-coach",
+  "title": "家庭培养协作官",
+  "category": "education",
+  "summary": "围绕孩子画像、家庭约束和培养目标，生成真实可执行的每周培养课表，并支持增量调整。",
+  "keywords": ["育儿计划", "课表生成", "家庭培养", "时间安排"],
+  "user_needs": ["生成孩子每周培养计划", "整理家庭课表和作息", "在现实约束下调整育儿安排"],
+  "source_dir": ".",
+  "entry": "SKILL.md",
+  "package_strategy": "on-demand",
+  "package_format": "skill",
+  "status": "ready"
+}
