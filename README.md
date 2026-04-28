@@ -8,8 +8,10 @@
 
 - 名称：`family-cultivation-coach`
 - 中文名：家庭培养协作官
+- 当前发布版本：`1.6.1`
 - 入口文件：`SKILL.md`
 - 默认打包格式：`.skill`
+- ClawHub：已发布，可直接安装
 
 ## 适合场景
 
@@ -103,6 +105,26 @@ Skill 会按 5 组问题逐轮收集信息，大约 10 分钟生成第一版课�
 ```
 
 ## 安装方式
+
+推荐直接通过 ClawHub 安装：
+
+```bash
+clawhub install family-cultivation-coach
+```
+
+安装后不要先看文档，直接发：
+
+```text
+我想给孩子建一个每周培养计划
+```
+
+如果需要检查安装结果，可以运行：
+
+```bash
+clawhub inspect family-cultivation-coach
+```
+
+本地目录安装仍然可用，适合调试或未发布前验证：
 
 支持目录式 skill 的工具可以直接把本仓库作为 skill 目录使用，或者复制到本地 skill 目录：
 
