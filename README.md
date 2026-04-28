@@ -140,3 +140,23 @@ cp feishu_config.example.md feishu_config.md
 - `DEVELOPMENT_LOG.md` 保留开发过程和产品决策记录。
 - `feishu_config.example.md` 放飞书多维表格配置模板；真实 `feishu_config.md` 为本地私有文件，不提交公开仓库。
 - 修改核心能力后，同步更新 README 和示例。
+
+---
+
+## 关于作者
+
+`作者名(全网同名)`：AI生命克劳德
+
+`微信公众号`：AI生命克劳德
+
+我的内容更新第一平台，最全最快，请扫码优先关注！
+
+![微信公众号二维码](https://images.reai.group/images/2026/04/22/%7B20260422-235508_WMLwQt.jpg)
+
+`小红书`：AI生命克劳德
+
+![小红书二维码](https://images.reai.group/images/2026/04/22/%7B20260422-235508_5JImsn.jpg)
+
+`知乎`：AI生命克劳德
+
+![知乎二维码](https://images.reai.group/images/2026/04/22/%7B20260422-235508_XcD04C.png)
