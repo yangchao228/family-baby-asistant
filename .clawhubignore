@@ -1,0 +1,12 @@
+.git
+.gitignore
+.clawhub
+.clawdhub
+dist
+scripts
+README.md
+USER_GUIDE.md
+todo.md
+DEVELOPMENT_LOG.md
+LICENSE
+skill.json
