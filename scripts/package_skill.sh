@@ -15,10 +15,10 @@ INCLUDE_PATHS=(
 )
 
 slug="$(awk -F': ' '/^name:/ {print $2; exit}' "$ROOT_DIR/SKILL.md")"
-version="$(awk -F': ' '/^version:/ {print $2; exit}' "$ROOT_DIR/SKILL.md")"
+version="$(jq -r '.version // empty' "$ROOT_DIR/skill.json")"
 
 if [[ -z "${slug:-}" || -z "${version:-}" ]]; then
-  echo "failed to parse name/version from SKILL.md" >&2
+  echo "failed to parse name from SKILL.md or version from skill.json" >&2
   exit 1
 fi
 
